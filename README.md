@@ -29,7 +29,7 @@ Hotel Booking Management Hub models real-world hospitality operations across mul
 
 | Layer | Technology |
 |---|---|
-| Language | C++17 |
+| Language | C++ |
 | UI framework | Qt Widgets, Qt Designer |
 | Build system | qmake (Qt Creator) |
 | Database | Microsoft SQL Server |
