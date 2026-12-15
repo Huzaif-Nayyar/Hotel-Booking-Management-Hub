@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>HotelDialog</class>
+ <widget class="QDialog" name="HotelDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>841</width>
+    <height>699</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Add Hotel</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #F5F7FA;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="lblFormTitle">
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>18</pointsize>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #172B45;
+    background-color: transparent;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 18pt;
+    font-weight: bold;
+}</string>
+     </property>
+     <property name="text">
+      <string>Add New Hotel</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QFormLayout" name="formLayout">
+     <property name="horizontalSpacing">
+      <number>15</number>
+     </property>
+     <property name="verticalSpacing">
+      <number>12</number>
+     </property>
+     <property name="leftMargin">
+      <number>20</number>
+     </property>
+     <property name="topMargin">
+      <number>20</number>
+     </property>
+     <property name="rightMargin">
+      <number>20</number>
+     </property>
+     <property name="bottomMargin">
+      <number>20</number>
+     </property>
+     <item row="0" column="0">
+      <widget class="QLabel" name="lblHotelName">
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel {
+    color: #172B45;
+    background-color: transparent;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: normal;
+}</string>
+       </property>
+       <property name="text">
+        <string>Hotel Name</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="txtHotelName">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>36</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    color: #172B45;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+
+QLineEdit:focus {
+    border: 1px solid #D6A84F;
+}</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="lblHotelAddress">
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel {
+    color: #172B45;
+    background-color: transparent;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: normal;
+}</string>
+       </property>
+       <property name="text">
+        <string>Address</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QLineEdit" name="txtHotelAddress">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>36</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    color: #172B45;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+
+QLineEdit:focus {
+    border: 1px solid #D6A84F;
+}</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="lblHotelCity">
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel {
+    color: #172B45;
+    background-color: transparent;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: normal;
+}</string>
+       </property>
+       <property name="text">
+        <string>City</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QComboBox" name="cmbHotelCity">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>36</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QComboBox {
+    background-color: #FFFFFF;
+    color: #172B45;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+
+QComboBox:focus {
+    border: 1px solid #D6A84F;
+}</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="0">
+      <widget class="QLabel" name="lblHotelPhone">
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel {
+    color: #172B45;
+    background-color: transparent;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: normal;
+}</string>
+       </property>
+       <property name="text">
+        <string>Phone Number</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="1">
+      <widget class="QLineEdit" name="txtHotelPhone">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>36</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    color: #172B45;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+
+QLineEdit:focus {
+    border: 1px solid #D6A84F;
+}</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="0">
+      <widget class="QLabel" name="lblStaffEmail">
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel {
+    color: #172B45;
+    background-color: transparent;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: normal;
+}</string>
+       </property>
+       <property name="text">
+        <string>lblHotelEmail</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="1">
+      <widget class="QLineEdit" name="txtHotelEmail">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>36</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    color: #172B45;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+
+QLineEdit:focus {
+    border: 1px solid #D6A84F;
+}</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_2">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <item>
+      <widget class="QPushButton" name="btnCancelHotel">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>38</height>
+        </size>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton {
+    background-color: #E9EDF2;
+    color: #172B45;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 8px 20px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #DCE6F1;
+}
+
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+       </property>
+       <property name="text">
+        <string>Cancel</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnSaveHotel">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>38</height>
+        </size>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #263D59;
+}
+
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+       </property>
+       <property name="text">
+        <string>Save</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
