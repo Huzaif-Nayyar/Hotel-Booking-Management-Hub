@@ -1,0 +1,2518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1482</width>
+    <height>912</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Hotel Booking Management Hub</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_12">
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_2">
+      <item>
+       <widget class="QWidget" name="sidebar" native="true">
+        <property name="minimumSize">
+         <size>
+          <width>220</width>
+          <height>0</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>220</width>
+          <height>16777215</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: #172B45;
+</string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayout_2">
+         <property name="spacing">
+          <number>18</number>
+         </property>
+         <item>
+          <widget class="QWidget" name="widget" native="true">
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>38</height>
+            </size>
+           </property>
+           <layout class="QHBoxLayout" name="horizontalLayout_7">
+            <item>
+             <widget class="QLabel" name="lblTitleHotel">
+              <property name="font">
+               <font>
+                <pointsize>14</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #D6A84F;
+background-color: transparent;</string>
+              </property>
+              <property name="text">
+               <string>Hotel Booking</string>
+              </property>
+              <property name="scaledContents">
+               <bool>false</bool>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignmentFlag::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblTitleHub">
+              <property name="font">
+               <font>
+                <pointsize>14</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #FFFFFF;
+background-color: transparent;</string>
+              </property>
+              <property name="text">
+               <string>Hub</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnDashboard">
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>38</height>
+            </size>
+           </property>
+           <property name="font">
+            <font>
+             <pointsize>11</pointsize>
+             <bold>false</bold>
+            </font>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton {
+    background-color: transparent;
+    color: #FFFFFF;
+    border-radius: 6px;
+    padding: 8px;
+    font-weight: normal;
+}
+
+QPushButton:hover {
+    background-color: #263D59;
+}
+
+QPushButton:pressed {
+    background-color: #172B45;
+}
+
+QPushButton:checked {
+    background-color: #263D59;
+    color: #D6A84F;
+    border-left: 4px solid #D6A84F;
+    font-weight: bold;
+}
+</string>
+           </property>
+           <property name="text">
+            <string>Dashboard</string>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="checked">
+            <bool>true</bool>
+           </property>
+           <property name="autoExclusive">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnHotelsRooms">
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>38</height>
+            </size>
+           </property>
+           <property name="font">
+            <font>
+             <pointsize>11</pointsize>
+             <bold>false</bold>
+            </font>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton {
+    background-color: transparent;
+    color: #FFFFFF;
+    border-radius: 6px;
+    padding: 8px;
+    font-weight: normal;
+}
+
+QPushButton:hover {
+    background-color: #263D59;
+}
+
+QPushButton:pressed {
+    background-color: #172B45;
+}
+
+QPushButton:checked {
+    background-color: #263D59;
+    color: #D6A84F;
+    border-left: 4px solid #D6A84F;
+    font-weight: bold;
+}</string>
+           </property>
+           <property name="text">
+            <string>Hotels &amp; Rooms </string>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="autoExclusive">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnGuests">
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>38</height>
+            </size>
+           </property>
+           <property name="font">
+            <font>
+             <pointsize>11</pointsize>
+             <bold>false</bold>
+            </font>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton {
+    background-color: transparent;
+    color: #FFFFFF;
+    border-radius: 6px;
+    padding: 8px;
+    font-weight: normal;
+}
+
+QPushButton:hover {
+    background-color: #263D59;
+}
+
+QPushButton:pressed {
+    background-color: #172B45;
+}
+
+QPushButton:checked {
+    background-color: #263D59;
+    color: #D6A84F;
+    border-left: 4px solid #D6A84F;
+    font-weight: bold;
+}</string>
+           </property>
+           <property name="text">
+            <string>Guest Management</string>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="autoExclusive">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnBookings">
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>38</height>
+            </size>
+           </property>
+           <property name="font">
+            <font>
+             <pointsize>11</pointsize>
+             <bold>false</bold>
+            </font>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton {
+    background-color: transparent;
+    color: #FFFFFF;
+    border-radius: 6px;
+    padding: 8px;
+    font-weight: normal;
+}
+
+QPushButton:hover {
+    background-color: #263D59;
+}
+
+QPushButton:pressed {
+    background-color: #172B45;
+}
+
+QPushButton:checked {
+    background-color: #263D59;
+    color: #D6A84F;
+    border-left: 4px solid #D6A84F;
+    font-weight: bold;
+}</string>
+           </property>
+           <property name="text">
+            <string>Booking Management</string>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="autoExclusive">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnServicesBilling">
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>38</height>
+            </size>
+           </property>
+           <property name="font">
+            <font>
+             <pointsize>11</pointsize>
+             <bold>false</bold>
+            </font>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton {
+    background-color: transparent;
+    color: #FFFFFF;
+    border-radius: 6px;
+    padding: 8px;
+    font-weight: normal;
+}
+
+QPushButton:hover {
+    background-color: #263D59;
+}
+
+QPushButton:pressed {
+    background-color: #172B45;
+}
+
+QPushButton:checked {
+    background-color: #263D59;
+    color: #D6A84F;
+    border-left: 4px solid #D6A84F;
+    font-weight: bold;
+}</string>
+           </property>
+           <property name="text">
+            <string>Services &amp; Billing </string>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="autoExclusive">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnStaff">
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>38</height>
+            </size>
+           </property>
+           <property name="font">
+            <font>
+             <pointsize>11</pointsize>
+             <bold>false</bold>
+            </font>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton {
+    background-color: transparent;
+    color: #FFFFFF;
+    border-radius: 6px;
+    padding: 8px;
+    font-weight: normal;
+}
+
+QPushButton:hover {
+    background-color: #263D59;
+}
+
+QPushButton:pressed {
+    background-color: #172B45;
+}
+
+QPushButton:checked {
+    background-color: #263D59;
+    color: #D6A84F;
+    border-left: 4px solid #D6A84F;
+    font-weight: bold;
+}</string>
+           </property>
+           <property name="text">
+            <string>Staff Management</string>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="autoExclusive">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="verticalSpacer_2">
+           <property name="orientation">
+            <enum>Qt::Orientation::Vertical</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>20</width>
+             <height>40</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnExit">
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>38</height>
+            </size>
+           </property>
+           <property name="font">
+            <font>
+             <pointsize>11</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>Exit Application </string>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="autoExclusive">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QWidget" name="contentbar" native="true">
+        <property name="palette">
+         <palette>
+          <active>
+           <colorrole role="Window">
+            <brush brushstyle="SolidPattern">
+             <color alpha="255">
+              <red>245</red>
+              <green>247</green>
+              <blue>250</blue>
+             </color>
+            </brush>
+           </colorrole>
+          </active>
+          <inactive>
+           <colorrole role="Window">
+            <brush brushstyle="SolidPattern">
+             <color alpha="255">
+              <red>245</red>
+              <green>247</green>
+              <blue>250</blue>
+             </color>
+            </brush>
+           </colorrole>
+          </inactive>
+          <disabled>
+           <colorrole role="Base">
+            <brush brushstyle="SolidPattern">
+             <color alpha="255">
+              <red>245</red>
+              <green>247</green>
+              <blue>250</blue>
+             </color>
+            </brush>
+           </colorrole>
+           <colorrole role="Window">
+            <brush brushstyle="SolidPattern">
+             <color alpha="255">
+              <red>245</red>
+              <green>247</green>
+              <blue>250</blue>
+             </color>
+            </brush>
+           </colorrole>
+          </disabled>
+         </palette>
+        </property>
+        <property name="autoFillBackground">
+         <bool>true</bool>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayout_3">
+         <item>
+          <widget class="QStackedWidget" name="mainStackedWidget">
+           <widget class="QWidget" name="dashboardPage">
+            <property name="autoFillBackground">
+             <bool>true</bool>
+            </property>
+            <property name="styleSheet">
+             <string notr="true"/>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_dashboard" stretch="0,0,0,0,0,0,0,1">
+             <property name="spacing">
+              <number>10</number>
+             </property>
+             <property name="leftMargin">
+              <number>20</number>
+             </property>
+             <property name="topMargin">
+              <number>16</number>
+             </property>
+             <property name="rightMargin">
+              <number>20</number>
+             </property>
+             <property name="bottomMargin">
+              <number>16</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="lblPageTitle">
+               <property name="font">
+                <font>
+                 <pointsize>22</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: #172B45;
+background-color: transparent;</string>
+               </property>
+               <property name="text">
+                <string>Dashboard</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="welcomeDateWidget" native="true">
+               <layout class="QHBoxLayout" name="horizontalLayout_5">
+                <item>
+                 <widget class="QLabel" name="lblWelcome">
+                  <property name="font">
+                   <font>
+                    <pointsize>11</pointsize>
+                    <bold>true</bold>
+                   </font>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                  </property>
+                  <property name="text">
+                   <string>Welcome to Hotel Booking Management Hub</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QLabel" name="lblCurrentDate">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="font">
+                   <font>
+                    <pointsize>10</pointsize>
+                   </font>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                  </property>
+                  <property name="text">
+                   <string>Saturday, 07 November 2026</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="hotelFilterWidget" native="true">
+               <layout class="QHBoxLayout" name="horizontalLayout_6">
+                <property name="spacing">
+                 <number>8</number>
+                </property>
+                <property name="leftMargin">
+                 <number>0</number>
+                </property>
+                <property name="topMargin">
+                 <number>0</number>
+                </property>
+                <property name="rightMargin">
+                 <number>0</number>
+                </property>
+                <item>
+                 <widget class="QLabel" name="lblHotelFilter">
+                  <property name="font">
+                   <font>
+                    <pointsize>12</pointsize>
+                    <bold>true</bold>
+                   </font>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                  </property>
+                  <property name="text">
+                   <string>Select Hotel </string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="cmbHotelFilter">
+                  <property name="minimumSize">
+                   <size>
+                    <width>220</width>
+                    <height>30</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>16777215</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="font">
+                   <font>
+                    <family>Segoe UI</family>
+                    <pointsize>10</pointsize>
+                   </font>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QComboBox {
+    background-color: #FFFFFF;
+    color: #172B45;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+
+QComboBox:hover {
+    border: 1px solid #D6A84F;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 25px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #FFFFFF;
+    color: #172B45;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    border: 1px solid #D9D9D9;
+}</string>
+                  </property>
+                  <item>
+                   <property name="text">
+                    <string>All Hotels</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="metricsRow1" native="true">
+               <layout class="QHBoxLayout" name="horizontalLayout">
+                <item>
+                 <widget class="QWidget" name="cardTotalHotels" native="true">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>100</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>16777215</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QWidget#cardTotalHotels {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-top: 3px solid #D6A84F;
+    border-radius: 8px;
+}
+
+QWidget#cardTotalHotels QLabel {
+    background-color: transparent;
+    border: none;
+    color: #172B45;
+}</string>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_4">
+                   <item>
+                    <widget class="QLabel" name="lblTotalHotels">
+                     <property name="font">
+                      <font>
+                       <pointsize>14</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>Total Hotels</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="valTotalHotels">
+                     <property name="font">
+                      <font>
+                       <pointsize>22</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>0</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QWidget" name="cardTotalRooms" native="true">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>100</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>16777215</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="font">
+                   <font>
+                    <pointsize>10</pointsize>
+                   </font>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QWidget#cardTotalRooms {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-top: 3px solid #D6A84F;
+    border-radius: 8px;
+}
+
+QWidget#cardTotalRooms QLabel {
+    background-color: transparent;
+    border: none;
+    color: #172B45;
+}</string>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_6">
+                   <item>
+                    <widget class="QLabel" name="lblTotalRooms">
+                     <property name="font">
+                      <font>
+                       <pointsize>14</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>Total Rooms</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="valTotalRooms">
+                     <property name="font">
+                      <font>
+                       <pointsize>22</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>0</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QWidget" name="cardAvailableRooms" native="true">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>100</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>16777215</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QWidget#cardAvailableRooms {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-top: 3px solid #D6A84F;
+    border-radius: 8px;
+}
+
+QWidget#cardAvailableRooms QLabel {
+    background-color: transparent;
+    border: none;
+    color: #172B45;
+}</string>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_5">
+                   <item>
+                    <widget class="QLabel" name="lblAvailableRooms">
+                     <property name="font">
+                      <font>
+                       <pointsize>14</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>Available Rooms</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="valAvailableRooms">
+                     <property name="font">
+                      <font>
+                       <pointsize>22</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>0</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="metricsRow2" native="true">
+               <layout class="QHBoxLayout" name="horizontalLayout_3">
+                <item>
+                 <widget class="QWidget" name="cardOccupiedRooms" native="true">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>100</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QWidget#cardOccupiedRooms {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-top: 3px solid #D6A84F;
+    border-radius: 8px;
+}
+
+QWidget#cardOccupiedRooms QLabel {
+    background-color: transparent;
+    border: none;
+    color: #172B45;
+}</string>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout">
+                   <item>
+                    <widget class="QLabel" name="lblOccupiedRooms">
+                     <property name="font">
+                      <font>
+                       <pointsize>14</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>Occupied Rooms</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="valOccupiedRooms">
+                     <property name="font">
+                      <font>
+                       <pointsize>22</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>0</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QWidget" name="cardActiveBookings" native="true">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>100</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QWidget#cardActiveBookings {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-top: 3px solid #D6A84F;
+    border-radius: 8px;
+}
+
+QWidget#cardActiveBookings QLabel {
+    background-color: transparent;
+    border: none;
+    color: #172B45;
+}</string>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_8">
+                   <item>
+                    <widget class="QLabel" name="lblActiveBookings">
+                     <property name="font">
+                      <font>
+                       <pointsize>14</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>Active Bookings</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="valActiveBookings">
+                     <property name="font">
+                      <font>
+                       <pointsize>22</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>0</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QWidget" name="cardMaintenanceRooms" native="true">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>100</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QWidget#cardMaintenanceRooms {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-top: 3px solid #D6A84F;
+    border-radius: 8px;
+}
+
+QWidget#cardMaintenanceRooms QLabel {
+    background-color: transparent;
+    border: none;
+    color: #172B45;
+}</string>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_9">
+                   <item>
+                    <widget class="QLabel" name="lblMaintenanceRooms">
+                     <property name="font">
+                      <font>
+                       <pointsize>14</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>Maintenance Rooms</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="valMaintenanceRooms">
+                     <property name="font">
+                      <font>
+                       <pointsize>22</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>0</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="metricsRow3" native="true">
+               <layout class="QHBoxLayout" name="horizontalLayout_4">
+                <item>
+                 <widget class="QWidget" name="cardTotalRevenue" native="true">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>100</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QWidget#cardTotalRevenue {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-top: 3px solid #D6A84F;
+    border-radius: 8px;
+}
+
+QWidget#cardTotalRevenue QLabel {
+    background-color: transparent;
+    border: none;
+    color: #172B45;
+}</string>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_10">
+                   <item>
+                    <widget class="QLabel" name="lblTotalRevenue">
+                     <property name="font">
+                      <font>
+                       <pointsize>14</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>Total Revenue</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="valTotalRevenue">
+                     <property name="font">
+                      <font>
+                       <pointsize>22</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>0</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QWidget" name="cardTodayRevenue" native="true">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>100</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QWidget#cardTodayRevenue {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-top: 3px solid #D6A84F;
+    border-radius: 8px;
+}
+
+QWidget#cardTodayRevenue QLabel {
+    background-color: transparent;
+    border: none;
+    color: #172B45;
+}</string>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_11">
+                   <item>
+                    <widget class="QLabel" name="lblTodayRevenue">
+                     <property name="font">
+                      <font>
+                       <pointsize>14</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>Today's Revenue</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="valTodayRevenue">
+                     <property name="font">
+                      <font>
+                       <pointsize>22</pointsize>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string>0</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QWidget" name="extraaa" native="true"/>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblRecentBookings">
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>36</height>
+                </size>
+               </property>
+               <property name="font">
+                <font>
+                 <pointsize>18</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: #172B45;
+background-color: transparent;</string>
+               </property>
+               <property name="text">
+                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Recent Bookings&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+               </property>
+               <property name="textFormat">
+                <enum>Qt::TextFormat::RichText</enum>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QTableView" name="tableRecentBookings">
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>180</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+border-radius: 8px;
+}
+
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+               </property>
+               <property name="editTriggers">
+                <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+               </property>
+               <property name="alternatingRowColors">
+                <bool>true</bool>
+               </property>
+               <property name="selectionBehavior">
+                <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+               </property>
+               <property name="showGrid">
+                <bool>false</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+           <widget class="QWidget" name="staffManagementPage">
+            <layout class="QVBoxLayout" name="verticalLayout_25">
+             <item>
+              <widget class="QLabel" name="lblStaffPageTitle">
+               <property name="font">
+                <font>
+                 <pointsize>20</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLabel {
+    color: #172B45;
+    background-color: transparent;
+}</string>
+               </property>
+               <property name="text">
+                <string>Staff Management</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="widget_5" native="true">
+               <layout class="QHBoxLayout" name="horizontalLayout_10">
+                <item>
+                 <widget class="QLineEdit" name="txtSearchStaff">
+                  <property name="styleSheet">
+                   <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    color: #172B45;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+
+QLineEdit:focus {
+    border: 1px solid #D6A84F;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>Search...</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnSearchStaff">
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: #263D59;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #172B45;
+}
+
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>Search</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnAddStaff">
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #263D59;
+}
+
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>+ Add New</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QTableView" name="tableStaff">
+               <property name="styleSheet">
+                <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+               </property>
+               <property name="editTriggers">
+                <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+               </property>
+               <property name="alternatingRowColors">
+                <bool>true</bool>
+               </property>
+               <property name="selectionMode">
+                <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+               </property>
+               <property name="selectionBehavior">
+                <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+           <widget class="QWidget" name="hotelsRoomsPage">
+            <layout class="QVBoxLayout" name="verticalLayout_hotelsRooms">
+             <property name="spacing">
+              <number>0</number>
+             </property>
+             <property name="leftMargin">
+              <number>16</number>
+             </property>
+             <property name="topMargin">
+              <number>12</number>
+             </property>
+             <property name="rightMargin">
+              <number>16</number>
+             </property>
+             <property name="bottomMargin">
+              <number>16</number>
+             </property>
+             <item>
+              <widget class="QWidget" name="widget_2" native="true">
+               <property name="font">
+                <font>
+                 <pointsize>20</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <layout class="QVBoxLayout" name="verticalLayout_7">
+                <item>
+                 <widget class="QLabel" name="lblPageTitle_2">
+                  <property name="font">
+                   <font>
+                    <pointsize>20</pointsize>
+                    <bold>true</bold>
+                   </font>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                  </property>
+                  <property name="text">
+                   <string>Hotels &amp; Rooms</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QTabWidget" name="tabHotelsRooms">
+                  <property name="styleSheet">
+                   <string notr="true">QTabWidget::pane {
+    border: 1px solid #D9D9D9;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+}
+
+QTabBar::tab {
+    background-color: #E9EDF2;
+    color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin-right: 4px;
+    border: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+QTabBar::tab:selected {
+    background-color: #172B45;
+    color: #D6A84F;
+    border-bottom: 3px solid #D6A84F;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #DCE6F1;
+}</string>
+                  </property>
+                  <property name="currentIndex">
+                   <number>0</number>
+                  </property>
+                  <widget class="QWidget" name="hotelsTab">
+                   <attribute name="title">
+                    <string>Hotels</string>
+                   </attribute>
+                   <layout class="QVBoxLayout" name="verticalLayout_13">
+                    <item>
+                     <widget class="QLabel" name="lblHotelsHeading">
+                      <property name="font">
+                       <font>
+                        <pointsize>16</pointsize>
+                        <bold>true</bold>
+                       </font>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                      </property>
+                      <property name="text">
+                       <string>Hotels</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QPushButton" name="btnAddHotel">
+                      <property name="minimumSize">
+                       <size>
+                        <width>0</width>
+                        <height>36</height>
+                       </size>
+                      </property>
+                      <property name="font">
+                       <font>
+                        <pointsize>10</pointsize>
+                        <bold>true</bold>
+                       </font>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background-color: #263D59;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                      </property>
+                      <property name="text">
+                       <string>	+ Add New</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QTableView" name="tableHotels">
+                      <property name="styleSheet">
+                       <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+                      </property>
+                      <property name="editTriggers">
+                       <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+                      </property>
+                      <property name="alternatingRowColors">
+                       <bool>true</bool>
+                      </property>
+                      <property name="selectionMode">
+                       <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+                      </property>
+                      <property name="selectionBehavior">
+                       <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                  <widget class="QWidget" name="roomsTab">
+                   <attribute name="title">
+                    <string>Rooms</string>
+                   </attribute>
+                   <layout class="QVBoxLayout" name="verticalLayout_14">
+                    <item>
+                     <widget class="QLabel" name="lblRoomsHeading">
+                      <property name="font">
+                       <font>
+                        <pointsize>16</pointsize>
+                        <bold>true</bold>
+                       </font>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                      </property>
+                      <property name="text">
+                       <string>Rooms</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QPushButton" name="btnAddRoom">
+                      <property name="minimumSize">
+                       <size>
+                        <width>0</width>
+                        <height>36</height>
+                       </size>
+                      </property>
+                      <property name="font">
+                       <font>
+                        <pointsize>10</pointsize>
+                        <bold>true</bold>
+                       </font>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background-color: #263D59;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                      </property>
+                      <property name="text">
+                       <string>	+ Add New</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QTableView" name="tableRooms">
+                      <property name="styleSheet">
+                       <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+                      </property>
+                      <property name="editTriggers">
+                       <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+                      </property>
+                      <property name="alternatingRowColors">
+                       <bool>true</bool>
+                      </property>
+                      <property name="selectionMode">
+                       <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+                      </property>
+                      <property name="selectionBehavior">
+                       <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                  <widget class="QWidget" name="roomTypesTab">
+                   <attribute name="title">
+                    <string>Room Types</string>
+                   </attribute>
+                   <layout class="QVBoxLayout" name="verticalLayout_15">
+                    <item>
+                     <widget class="QLabel" name="lblRoomTypesHeading">
+                      <property name="font">
+                       <font>
+                        <pointsize>16</pointsize>
+                        <bold>true</bold>
+                       </font>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                      </property>
+                      <property name="text">
+                       <string>Room Types</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QPushButton" name="btnAddRoomType">
+                      <property name="minimumSize">
+                       <size>
+                        <width>0</width>
+                        <height>36</height>
+                       </size>
+                      </property>
+                      <property name="font">
+                       <font>
+                        <pointsize>10</pointsize>
+                        <bold>true</bold>
+                       </font>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background-color: #263D59;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                      </property>
+                      <property name="text">
+                       <string>+ Add New</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QTableView" name="tableRoomTypes">
+                      <property name="styleSheet">
+                       <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+                      </property>
+                      <property name="editTriggers">
+                       <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+                      </property>
+                      <property name="alternatingRowColors">
+                       <bool>true</bool>
+                      </property>
+                      <property name="selectionMode">
+                       <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+                      </property>
+                      <property name="selectionBehavior">
+                       <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                  <widget class="QWidget" name="maintenanceTab">
+                   <attribute name="title">
+                    <string>Maintenance</string>
+                   </attribute>
+                   <layout class="QVBoxLayout" name="verticalLayout_16">
+                    <item>
+                     <widget class="QLabel" name="lblMaintenanceHeading">
+                      <property name="font">
+                       <font>
+                        <pointsize>16</pointsize>
+                        <bold>true</bold>
+                       </font>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                      </property>
+                      <property name="text">
+                       <string>Maintenance</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QPushButton" name="btnAddMaintenance">
+                      <property name="minimumSize">
+                       <size>
+                        <width>0</width>
+                        <height>36</height>
+                       </size>
+                      </property>
+                      <property name="font">
+                       <font>
+                        <pointsize>10</pointsize>
+                        <bold>true</bold>
+                       </font>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background-color: #263D59;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                      </property>
+                      <property name="text">
+                       <string>+ Add New</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QTableView" name="tableMaintenance">
+                      <property name="styleSheet">
+                       <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+                      </property>
+                      <property name="editTriggers">
+                       <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+                      </property>
+                      <property name="alternatingRowColors">
+                       <bool>true</bool>
+                      </property>
+                      <property name="selectionMode">
+                       <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+                      </property>
+                      <property name="selectionBehavior">
+                       <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+           <widget class="QWidget" name="guestManagementPage">
+            <layout class="QVBoxLayout" name="verticalLayout_17">
+             <item>
+              <widget class="QLabel" name="lblGuestPageTitle">
+               <property name="font">
+                <font>
+                 <pointsize>20</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: #172B45;
+background-color: transparent;</string>
+               </property>
+               <property name="text">
+                <string>Guest Management</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="widget_3" native="true">
+               <layout class="QHBoxLayout" name="horizontalLayout_8">
+                <item>
+                 <widget class="QLineEdit" name="txtSearchGuest">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>36</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    color: #172B45;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+QLineEdit:focus {
+    border: 1px solid #D6A84F;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>Search...</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnSearchGuest">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>36</height>
+                   </size>
+                  </property>
+                  <property name="font">
+                   <font>
+                    <pointsize>10</pointsize>
+                    <bold>true</bold>
+                   </font>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: #263D59;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background-color: #172B45;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>	Search</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnAddGuest">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>36</height>
+                   </size>
+                  </property>
+                  <property name="font">
+                   <font>
+                    <pointsize>10</pointsize>
+                    <bold>true</bold>
+                   </font>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background-color: #263D59;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>	+ Add New</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QTableView" name="tableGuests">
+               <property name="styleSheet">
+                <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+border-radius: 8px;
+}
+
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+               </property>
+               <property name="editTriggers">
+                <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+               </property>
+               <property name="alternatingRowColors">
+                <bool>true</bool>
+               </property>
+               <property name="selectionMode">
+                <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+               </property>
+               <property name="selectionBehavior">
+                <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+           <widget class="QWidget" name="bookingManagementPage">
+            <layout class="QVBoxLayout" name="verticalLayout_18">
+             <item>
+              <widget class="QLabel" name="lblBookingPageTitle">
+               <property name="font">
+                <font>
+                 <pointsize>20</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: #172B45;
+background-color: transparent;</string>
+               </property>
+               <property name="text">
+                <string>booking</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="widget_4" native="true">
+               <layout class="QHBoxLayout" name="horizontalLayout_9">
+                <item>
+                 <widget class="QLineEdit" name="txtSearchBooking">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>36</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    color: #172B45;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+QLineEdit:focus {
+    border: 1px solid #D6A84F;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>Search...</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnSearchBooking">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>36</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: #263D59;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #172B45;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>Search</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnAddBooking">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>36</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #263D59;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>+ Add New</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QTableView" name="tableBookings">
+               <property name="styleSheet">
+                <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+               </property>
+               <property name="editTriggers">
+                <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+               </property>
+               <property name="alternatingRowColors">
+                <bool>true</bool>
+               </property>
+               <property name="selectionMode">
+                <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+               </property>
+               <property name="selectionBehavior">
+                <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+           <widget class="QWidget" name="servicesBillingPage">
+            <layout class="QVBoxLayout" name="verticalLayout_19">
+             <item>
+              <widget class="QTabWidget" name="tabServicesBilling_2">
+               <property name="styleSheet">
+                <string notr="true">QTabWidget::pane {
+    border: 1px solid #D9D9D9;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+}
+
+QTabBar::tab {
+    background-color: #E9EDF2;
+    color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin-right: 4px;
+    border: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+QTabBar::tab:selected {
+    background-color: #172B45;
+    color: #D6A84F;
+    border-bottom: 3px solid #D6A84F;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #DCE6F1;
+}</string>
+               </property>
+               <property name="currentIndex">
+                <number>2</number>
+               </property>
+               <widget class="QWidget" name="servicesTab">
+                <attribute name="title">
+                 <string>servicesTab</string>
+                </attribute>
+                <layout class="QVBoxLayout" name="verticalLayout_20">
+                 <item>
+                  <widget class="QLabel" name="lblServicesHeading">
+                   <property name="font">
+                    <font>
+                     <pointsize>16</pointsize>
+                     <bold>true</bold>
+                    </font>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                   </property>
+                   <property name="text">
+                    <string>Services</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="btnAddService">
+                   <property name="minimumSize">
+                    <size>
+                     <width>0</width>
+                     <height>36</height>
+                    </size>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #263D59;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>+ Add New</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QTableView" name="tableServices">
+                   <property name="styleSheet">
+                    <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+               <widget class="QWidget" name="bookingServicesTab">
+                <attribute name="title">
+                 <string>Booking Services</string>
+                </attribute>
+                <layout class="QVBoxLayout" name="verticalLayout_23">
+                 <item>
+                  <widget class="QLabel" name="lblServicesHeading_4">
+                   <property name="font">
+                    <font>
+                     <pointsize>16</pointsize>
+                     <bold>true</bold>
+                    </font>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                   </property>
+                   <property name="text">
+                    <string>Booking Services</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="btnAddBookingService">
+                   <property name="minimumSize">
+                    <size>
+                     <width>0</width>
+                     <height>36</height>
+                    </size>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #263D59;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>+ Add New</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QTableView" name="tableServices_4">
+                   <property name="styleSheet">
+                    <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+               <widget class="QWidget" name="paymentsTab">
+                <attribute name="title">
+                 <string>paymentsTab</string>
+                </attribute>
+                <layout class="QVBoxLayout" name="verticalLayout_21">
+                 <item>
+                  <widget class="QLabel" name="lblServicesHeading_5">
+                   <property name="font">
+                    <font>
+                     <pointsize>16</pointsize>
+                     <bold>true</bold>
+                    </font>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">color: #172B45;
+background-color: transparent;</string>
+                   </property>
+                   <property name="text">
+                    <string>payments</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="btnAddPayment">
+                   <property name="minimumSize">
+                    <size>
+                     <width>0</width>
+                     <height>36</height>
+                    </size>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color: #172B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #263D59;
+}
+QPushButton:pressed {
+    background-color: #D6A84F;
+    color: #172B45;
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>+ Add New</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QTableView" name="tableServices_5">
+                   <property name="styleSheet">
+                    <string notr="true">QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    color: #172B45;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DCE6F1;
+    selection-color: #172B45;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+QTableView::item {
+    padding: 8px;
+    border: none;
+}
+QHeaderView::section {
+    background-color: #172B45;
+    color: #FFFFFF;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblServicesBillingTitle">
+               <property name="font">
+                <font>
+                 <pointsize>20</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: #172B45;
+background-color: transparent;</string>
+               </property>
+               <property name="text">
+                <string>Services &amp; Billing</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1482</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
