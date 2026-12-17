@@ -37,6 +37,28 @@ Hotel Booking Management Hub models real-world hospitality operations across mul
 
 ## Getting Started
 
+## Screenshots
+
+### Dashboard & Hotel Filtering
+[screenshots/01-dashboard-all-hotels.png]
+[screenshots/02-dashboard-hotel-filter.png]
+[screenshots/03-dashboard-filtered-view.png]
+
+### Hotels & Rooms
+[screenshots/04-hotels-tab.png]
+[screenshots/05-rooms-tab.png]
+
+### Management Modules
+[screenshots/06-guest-management.png]
+[screenshots/07-booking-management.png]
+[screenshots/08-services-tab.png]
+[screenshots/09-payments-tab.png]
+[screenshots/10-staff-management.png]
+
+### CRUD Dialogs & Confirmations
+[screenshots/11-add-hotel-dialog.png]
+[screenshots/12-edit-room-dialog.png]
+[screenshots/13-delete-confirmation.png]
 ### Requirements
 
 - Qt (with Qt Creator and the Qt SQL module)
